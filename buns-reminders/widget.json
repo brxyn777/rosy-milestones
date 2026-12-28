@@ -1,16 +1,16 @@
 {
- "skill": "f578aba9.9e377991",
+ "skill": "f578aba9.55493bdc",
  "harness": "1.1",
  "name": "Buns Reminders",
- "prompt": "Create a widget for Buns: if I tell any chat 'set this as a reminder on the Buns widget', it shows up on my screen. Clean UI and UX, minimal, but Buns branded. Super simple: a tall 9x16 widget, reminders that other chats add, with priorities, and a check mark when done.",
+ "prompt": "Create a widget for Buns: if I tell any chat 'set this as a reminder on the Buns widget', it shows up on my screen. Clean UI and UX, clean, simple, masculine UI on a dark gray background. Super simple: a tall 9x16 widget, reminders that other chats add, with priorities, and a check mark when done. The count of reminders stands top left, the circles and high priority are pink.",
  "look": {
   "level": 3,
-  "style": "Buns peeks over",
+  "style": "Plain gray list",
   "idea": "What to remember next, and what is left",
-  "hero": "The next reminders, watched by Buns",
+  "hero": "The count, then the reminders",
   "archetype": "color-coded list",
-  "palette": "Buns pink and cream, indigo ink, lilac bow",
-  "type": "rounded, rows 15 semibold"
+  "palette": "dark gray, white ink, pink circles",
+  "type": "default, count bold, rows semibold"
  },
  "hosts": [],
  "location": false,
