@@ -1,0 +1,32 @@
+{
+ "skill": "f578aba9.9e377991",
+ "harness": "1.1",
+ "name": "Buns Reminders",
+ "prompt": "Create a widget for Buns: if I tell any chat 'set this as a reminder on the Buns widget', it shows up on my screen. Clean UI and UX, minimal, but Buns branded. Super simple: a tall 9x16 widget, reminders that other chats add, with priorities, and a check mark when done.",
+ "look": {
+  "level": 3,
+  "style": "Buns peeks over",
+  "idea": "What to remember next, and what is left",
+  "hero": "The next reminders, watched by Buns",
+  "archetype": "color-coded list",
+  "palette": "Buns pink and cream, indigo ink, lilac bow",
+  "type": "rounded, rows 15 semibold"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "chat",
+   "origin": "asked",
+   "words": "if I tell any chat, set this as a reminder on the buns widget"
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
